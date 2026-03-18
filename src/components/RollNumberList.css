@@ -1,0 +1,52 @@
+.roll-number-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.roll-number-list h3 {
+  color: #333;
+}
+
+.roll-number-list ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: #f9fafb;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.list-item:hover {
+  background: #f3f4f6;
+}
+
+.list-item.present {
+  background: #dcfce7;
+  border-left-color: #10b981;
+}
+
+.list-item.absent {
+  background: #fef2f2;
+  border-left-color: #ef4444;
+}
+
+.roll-num {
+  font-weight: 600;
+  color: #333;
+}
+
+.status {
+  font-size: 1.1rem;
+}
